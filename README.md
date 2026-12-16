@@ -1,4 +1,3 @@
-```markdown
 <h1 align="center">Hi there, I'm a Software Engineering Undergraduate 👋</h1>
 
 <p align="center">
