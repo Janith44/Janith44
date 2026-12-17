@@ -4,8 +4,6 @@
 
 Aspiring Full-Stack Software Engineer | Problem Solver | Technology Enthusiast
 
----
-
 ## About Me
 
 I'm a second-year Software Engineering undergraduate at the Sri Lanka Institute of Information Technology (SLIIT), passionate about software development and building practical solutions.
