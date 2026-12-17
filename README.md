@@ -2,22 +2,22 @@
 
 ### Second-Year Software Engineering Undergraduate at SLIIT
 
-## Programming Languages                               Frameworks & Technologies
+## Programming Languages                               
 
-- Java                                                 Spring Boot
-- JavaScript                                           Angular
-- Python                                               React
-- C#                                                   .NET
+- Java                                                 
+- JavaScript                                           
+- Python                                               
+- C#                                                   
 - F#
 - HTML
 - CSS
 
-## 
+## Frameworks & Technologies
 
-- 
-- 
-- 
-- 
+- Spring Boot
+- Angular
+- React
+- .NET
 
 ## Databases
 
