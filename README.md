@@ -1,6 +1,6 @@
-# Hi, I'm Janith 👋
+# Hi, I'm Thejitha Janith
 
-### Second-Year Software Engineering Undergraduate at SLIIT
+### Second Year Software Engineering Undergraduate at SLIIT
 
 ## Programming Languages                               
 
